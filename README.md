@@ -10,7 +10,7 @@ data pipelines and backend design.
 
 | Project | What it is |
 |---|---|
-| [**dobby-log**](https://github.com/Jiayue1030/dobby-log) | A flight recorder for AI coding agents: daily diary, end-of-day summary, dashboard. Local-first, zero dependencies. |
+| [**dobby-log**](https://github.com/jiayuezyn/dobby-log) | A flight recorder for AI coding agents: daily diary, end-of-day summary, dashboard. Local-first, zero dependencies. |
 
 ### 🧰 Usually working with
 
